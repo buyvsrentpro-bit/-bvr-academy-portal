@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 11, 17, 32;
+  --background-end-rgb: 11, 17, 32;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bunker-glass {
+    @apply backdrop-blur-xl bg-slate-900/60 border border-white/10 shadow-2xl transition-all duration-500;
+  }
+
+  .institutional-glow {
+    @apply absolute rounded-full blur-[150px] pointer-events-none opacity-40 mix-blend-screen animate-pulse;
+  }
+}

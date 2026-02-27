@@ -1,0 +1,21 @@
+BUYVSRENTPRO | INSTITUTIONAL DIVISION
+INSTITUTIONAL BRIEF 01.4-A: FINAL READINESS CERTIFICATION
+Status: GREEN LIGHT PROTOCOL ACTIVE
+
+I. THE DTI CEILING
+[ ] Validated Debt-to-Income is <= 36%.
+CITATION: Fannie Mae Selling Guide B3-6-02: Debt-to-Income Ratios.
+Current DTI: __________%
+
+II. THE 6-MONTH LIQUIDITY SHIELD
+[ ] 6 months of PITI + Maintenance in liquid reserves.
+CITATION: Fannie Mae Selling Guide B3-4.1-01: Minimum Reserve Requirements.
+Verified Reserves: $__________
+
+III. THE TAX ALPHA VERIFICATION
+[ ] 2026 Tax Shield offsets >= 15% of unrecoverable costs.
+Calculated Offset: __________%
+
+IV. CERTIFICATION
+I, ____________________, certify that my math is bulletproof and I am ready to enter Node 02.
+Verified by BuyVsRentPro Institutional Lab.

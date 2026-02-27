@@ -1,0 +1,50 @@
+================================================================================
+BUYVSRENTPRO | INSTITUTIONAL DIVISION
+DOCUMENT 01.2-B: CREDIT ENGINEERING ROADMAP
+Protocol: Mortgage Readiness Engineering (MRE)
+================================================================================
+
+I. THE 0.5% RATE DELTA ANALYSIS
+--------------------------------------------------------------------------------
+Mortgage pricing is tiered. The difference between 'Good' (700) and 
+'Elite' (760) is typically 0.50% in interest Rate.
+
+LOAN AMOUNT: $500,000 (Example)
+RATE A (700 Score): 7.25% -> P&I: $3,410
+RATE B (760 Score): 6.75% -> P&I: $3,243
+
+MONTHLY SAVINGS: $167
+30-YEAR INTEREST ALPHA: $60,120
+
+STRATEGY: A 40-point jump isn't just a number; it is a $60k wealth injection.
+
+
+II. FICO REALITY (THE MORTGAGE SCORES)
+--------------------------------------------------------------------------------
+Consumer-grade scores (Vantage/Credit Karma) are for marketing. 
+The Bunker models the actual 'Big Three' Mortgage scores:
+
+1. Equifax (FICO 5)
+2. Experian (FICO 2)
+3. TransUnion (FICO 4)
+
+Mortgage lenders use the MEDIAN of these three. We engineer for the median.
+
+
+III. THE 40-POINT JUMP PROTOCOL
+--------------------------------------------------------------------------------
+1. UTILIZATION COMPRESSION: Get revolvers under 7%.
+2. THE 'BUREAU SYNC': Audit for name/address mismatches that trigger flags.
+3. RAPID RESCORE: Execute mathematical corrections in 72-96 hours (requires 
+   lender collaboration).
+
+
+IV. EXECUTION CERTIFICATION
+--------------------------------------------------------------------------------
+I, ____________________, certify that I will evaluate my credit as a 
+capital asset, not a consumer vanity metric.
+
+
+================================================================================
+VERIFIED BY BUYVSRENTPRO INSTITUTIONAL LAB | PROPRIETARY ASSET MANAGER PROTOCOL
+================================================================================
